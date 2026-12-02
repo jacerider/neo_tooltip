@@ -1,7 +1,7 @@
 placement: top
 animation: shift-away
 trigger: 'mouseenter focus'
-color: base-900
+color: neutral-900
 border_color: ''
 border_radius: ''
 description_mode: tooltip

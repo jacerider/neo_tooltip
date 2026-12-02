@@ -162,7 +162,7 @@ class TooltipSettings extends SettingsBase {
     @apply border-r-default;
   }
   .tippy-content {
-    @apply p-6 text-base;
+    @apply p-6 text-neutral;
   }
 }",
     ];

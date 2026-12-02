@@ -95,7 +95,7 @@
 
     a,
     button {
-      @apply bg-base-900 hover:bg-base-600 hover:text-base-600-content;
+      @apply bg-neutral-900 hover:bg-neutral-600 hover:text-neutral-600-content;
       height: auto;
       width: 100%;
       overflow: auto;
